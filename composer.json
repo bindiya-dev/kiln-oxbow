@@ -1,0 +1,18 @@
+{
+    "name": "bindiyapatoliya/kiln-oxbow",
+    "description": "PHP coding exercise for a clean, testable OOP implementation",
+    "autoload": {
+        "psr-4": {
+            "Bindiyapatoliya\\KilnOxbow\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Bindiya Patoliya",
+            "email": "bindiyapatoliyagithub@gmail.com"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^13.3"
+    }
+}
