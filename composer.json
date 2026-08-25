@@ -3,7 +3,12 @@
     "description": "PHP coding exercise for a clean, testable OOP implementation",
     "autoload": {
         "psr-4": {
-            "Bindiyapatoliya\\KilnOxbow\\": "src/"
+           "Kiln\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Kiln\\Tests\\": "tests/"
         }
     },
     "authors": [
